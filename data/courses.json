@@ -1,0 +1,320 @@
+{
+  "academy": "ANICADE Academy",
+  "courses": [
+    {
+      "category": "IT Foundations",
+      "description": "Start from zero: what a computer is, how to use files and folders, stay safe online, and use everyday tools with confidence.",
+      "id": "computer-basics",
+      "lessons": [
+        {
+          "content": [
+            "A computer is a machine that takes in information (input), processes it following instructions, stores it, and gives back results (output). A keyboard, mouse, touchscreen and microphone are input devices. A screen, speakers and printer are output devices.",
+            "Inside, the processor (CPU) does the thinking, RAM is the short-term workspace that clears when the power goes off, and storage (an SSD or hard drive) keeps your files permanently. More RAM lets you run more programs at once; more storage lets you keep more files.",
+            "Computers come as desktops, laptops, tablets and phones. They all follow the same input-process-store-output pattern, so skills you learn on one mostly transfer to the others."
+          ],
+          "durationMinutes": 8,
+          "id": "what-is-a-computer",
+          "keyPoints": [
+            "Input, processing, storage and output are the four jobs of a computer.",
+            "RAM is temporary workspace; storage keeps files when power is off.",
+            "Phones, laptops and desktops all work on the same basic pattern."
+          ],
+          "title": "What Is a Computer?"
+        },
+        {
+          "content": [
+            "The operating system (OS) is the main software that runs the computer and lets you use it. Common examples are Windows, macOS, Linux and Android. The OS manages your files, runs your programs, and controls hardware like the screen and Wi-Fi.",
+            "You will spend most time on the desktop or home screen, opening apps from icons or a start menu, and switching between open windows. Learn three habits early: how to open and close an app properly, how to switch between apps, and how to shut down or restart safely instead of just cutting power.",
+            "Keep your OS updated. Updates fix security holes and bugs. When the computer offers an update, save your work and let it install, ideally while plugged into power."
+          ],
+          "durationMinutes": 10,
+          "id": "using-the-operating-system",
+          "keyPoints": [
+            "The OS runs the computer and manages files, apps and hardware.",
+            "Learn to open, close and switch between apps, and to shut down safely.",
+            "Install OS updates to fix security holes and bugs."
+          ],
+          "title": "Using the Operating System"
+        },
+        {
+          "content": [
+            "Everything you save is a file: a document, photo, song or video. Folders are containers that organise files, just like physical folders in a cabinet. A file name usually ends with an extension that shows its type, such as .docx for a Word document, .jpg for a photo and .pdf for a PDF.",
+            "Good organisation saves time. Make a folder per subject or project, give files clear names with dates where useful (for example 'invoice-2026-01.pdf' instead of 'final-final2.pdf'), and avoid saving everything on the desktop.",
+            "Deleting a file usually moves it to the Recycle Bin or Trash first, where you can restore it. Emptying the bin deletes it permanently, so check before you empty. Important files should also be backed up — copied to a flash drive, an external drive, or a cloud service — so one broken device does not lose everything."
+          ],
+          "durationMinutes": 10,
+          "id": "files-and-folders",
+          "keyPoints": [
+            "Files hold your work; folders organise files.",
+            "The extension (.docx, .jpg, .pdf) shows the file type.",
+            "Back up important files in a second place."
+          ],
+          "title": "Files and Folders"
+        },
+        {
+          "content": [
+            "Most office work is documents: letters, CVs, reports and invoices. Word processors such as Microsoft Word, Google Docs and LibreOffice Writer all work the same way — type your text, then format it with headings, bold, lists and alignment.",
+            "Use styles instead of manually making every heading big and bold. A heading style keeps formatting consistent and lets the program build a table of contents automatically. Always proofread before sending, and save as PDF when the layout must not change on someone else's computer.",
+            "Typing speed comes from practice, not talent. Keep your fingers on the home row (ASDF and JKL;), look at the screen instead of the keys, and practise a little every day. Even 30 words per minute makes computer work much less tiring."
+          ],
+          "durationMinutes": 12,
+          "id": "typing-and-documents",
+          "keyPoints": [
+            "Word processors share the same basics: type, then format.",
+            "Heading styles keep documents consistent.",
+            "Send PDF when the layout must stay fixed."
+          ],
+          "title": "Typing and Everyday Documents"
+        },
+        {
+          "content": [
+            "The internet is a network of networks connecting computers worldwide. A web browser (Chrome, Edge, Firefox) lets you visit websites by typing an address like anicadetech.xyz or by searching. The padlock icon and 'https' in the address mean the connection to that site is encrypted.",
+            "Email is still the standard for formal communication. A good email has a clear subject line, a polite greeting, short paragraphs, and your name at the end. Check attachments before sending, and never send passwords by email.",
+            "Data costs money, so be deliberate: close tabs you are not using, prefer Wi-Fi for big downloads and updates, and check which apps use the most data in your settings. Downloading a file saves a copy to your device; streaming plays it over the internet without keeping a full copy."
+          ],
+          "durationMinutes": 12,
+          "id": "internet-and-email",
+          "keyPoints": [
+            "A browser visits websites; https and the padlock mean an encrypted connection.",
+            "Clear subject lines and short paragraphs make good emails.",
+            "Downloading saves a copy; streaming plays over the internet."
+          ],
+          "title": "The Internet, Browsing and Email"
+        },
+        {
+          "content": [
+            "Use a different, long password for every important account, and turn on two-factor authentication (2FA) where it is offered — usually a code sent to your phone. A password manager can remember strong passwords for you.",
+            "Scams often arrive as messages that create urgency: 'Your account will be closed, click now.' Slow down, check the sender's real address, and never enter your password or mobile-money PIN on a page you reached from a surprise link. No bank or network will ask for your PIN.",
+            "Install apps only from official stores, keep software updated, and back up your files. If something feels wrong, stop and ask someone you trust before you click, pay or share."
+          ],
+          "durationMinutes": 10,
+          "id": "staying-safe-online",
+          "keyPoints": [
+            "Unique long passwords plus 2FA protect your accounts.",
+            "Urgency is a scam sign — slow down and verify the sender.",
+            "Never share your PIN or password; no bank or network will ask for it."
+          ],
+          "title": "Staying Safe Online"
+        }
+      ],
+      "level": "Beginner",
+      "passMark": 70,
+      "quiz": [
+        {
+          "answerIndex": 1,
+          "explanation": "Storage keeps files permanently. RAM is temporary workspace that clears when power goes off.",
+          "options": [
+            "RAM",
+            "Storage (SSD or hard drive)",
+            "The CPU",
+            "The monitor"
+          ],
+          "question": "Which part of a computer keeps your files permanently, even when the power is off?"
+        },
+        {
+          "answerIndex": 1,
+          "explanation": "The extension shows the file type: .pdf is a PDF, .jpg is a photo, .docx is a Word document.",
+          "options": [
+            "The file is a photo",
+            "The file type — it is a PDF document",
+            "The file is infected",
+            "The file is empty"
+          ],
+          "question": "What does the file extension .pdf tell you?"
+        },
+        {
+          "answerIndex": 1,
+          "explanation": "Updates patch security holes and fix bugs, keeping the computer safer and more reliable.",
+          "options": [
+            "They make the screen brighter",
+            "They fix security holes and bugs",
+            "They delete old files",
+            "They are only for decoration"
+          ],
+          "question": "Why should you install operating system updates?"
+        },
+        {
+          "answerIndex": 2,
+          "explanation": "Urgency plus a PIN request is a classic scam. Verify through official channels instead.",
+          "options": [
+            "Click quickly and enter the PIN",
+            "Reply with your PIN so they can check",
+            "Do not click; verify through the official app or number — no provider asks for your PIN",
+            "Forward the message to friends first"
+          ],
+          "question": "A message says your mobile-money account will be closed unless you click a link and enter your PIN now. What should you do?"
+        },
+        {
+          "answerIndex": 2,
+          "explanation": "Unique long passwords limit damage if one leaks, and 2FA adds a second check.",
+          "options": [
+            "Use your date of birth as the password everywhere",
+            "Share one password across all accounts so you remember it",
+            "A unique long password plus two-factor authentication",
+            "Write the password on the computer"
+          ],
+          "question": "What is the safest way to protect an important account?"
+        }
+      ],
+      "title": "Computer Basics"
+    },
+    {
+      "category": "Web Development",
+      "description": "Build your first web pages with HTML, style them with CSS, and add interactivity with JavaScript — the three languages of the web.",
+      "id": "web-development-starter",
+      "lessons": [
+        {
+          "content": [
+            "When you visit a website, your browser asks a server for files and the server sends them back. The browser then builds the page from three languages: HTML for structure, CSS for styling, and JavaScript for behaviour.",
+            "Every page has an address (URL) like https://anicadetech.xyz/courses. The 'https' part is the protocol, 'anicadetech.xyz' is the domain name, and '/courses' is the path to a specific page. Domain names are translated to server addresses by the DNS system, the internet's phone book.",
+            "Websites can be static (the same files for everyone) or dynamic (built per visitor, for example after logging in). As a beginner you will start with static pages — they are fast, cheap to host, and teach you the core skills everything else builds on."
+          ],
+          "durationMinutes": 10,
+          "id": "how-the-web-works",
+          "keyPoints": [
+            "Browsers request files from servers and build the page.",
+            "HTML = structure, CSS = style, JavaScript = behaviour.",
+            "A URL contains a protocol, a domain and a path."
+          ],
+          "title": "How the Web Works"
+        },
+        {
+          "content": [
+            "HTML uses tags to mark up content. Headings use h1 to h6, paragraphs use p, links use a with an href address, and images use img with a src file and alt text describing the image. Most tags come in pairs: an opening tag and a closing tag with a slash.",
+            "A minimal page starts with a doctype, then an html element containing a head (title and metadata, not shown on the page) and a body (everything the visitor sees). Use semantic tags like header, nav, main and footer so the structure makes sense to browsers, search engines and screen readers.",
+            "Write HTML that describes meaning, not appearance. 'This is a heading' is HTML's job; 'make it big and gold' belongs to CSS. Keeping that separation makes pages easier to restyle and maintain."
+          ],
+          "durationMinutes": 14,
+          "id": "html-structure",
+          "keyPoints": [
+            "Tags mark up headings, paragraphs, links and images.",
+            "Every page has a head (metadata) and a body (visible content).",
+            "HTML describes meaning; CSS handles appearance."
+          ],
+          "title": "HTML: Structuring a Page"
+        },
+        {
+          "content": [
+            "CSS rules select elements and set their properties: a selector, then declarations like color, background, font-size, margin and padding. You can select by tag name, by class (starting with a dot) for reusable styles, or by id (starting with a hash) for one specific element.",
+            "The box model is the key idea: every element is a box with content, padding inside the border, the border itself, and margin outside. Most layout confusion disappears once you picture the boxes. Setting box-sizing: border-box makes widths include padding and border, which is easier to reason about.",
+            "For layout, Flexbox arranges items in a row or column and Grid arranges them in rows and columns together. Media queries apply different styles at different screen widths, which is how one page works on both a phone and a desktop."
+          ],
+          "durationMinutes": 14,
+          "id": "css-styling",
+          "keyPoints": [
+            "CSS = selectors plus property declarations.",
+            "Every element is a box: content, padding, border, margin.",
+            "Flexbox, Grid and media queries handle modern layout."
+          ],
+          "title": "CSS: Styling a Page"
+        },
+        {
+          "content": [
+            "JavaScript runs in the browser and reacts to the user. Variables store values (let for values that change, const for values that do not), functions group reusable steps, and events like clicks trigger your code.",
+            "Through the DOM — the browser's live model of the page — JavaScript can read and change content: document.querySelector finds an element, textContent changes its text, and addEventListener runs a function when something happens, such as a button click.",
+            "Start small: a button that shows a message, a counter that goes up, a form that checks input before submitting. Open the browser console to see errors; reading error messages calmly is a core developer skill, not a sign of failure."
+          ],
+          "durationMinutes": 16,
+          "id": "javascript-basics",
+          "keyPoints": [
+            "let and const store values; functions group reusable steps.",
+            "The DOM lets JavaScript read and change the page.",
+            "Events (clicks, input, submit) trigger your code."
+          ],
+          "title": "JavaScript: Making Pages Interactive"
+        },
+        {
+          "content": [
+            "Put it together: create index.html with a header, a main section with a heading, paragraphs and a list, and a footer. Link a styles.css file in the head and a script.js file before the closing body tag. Open the file in a browser and you have a working web page — no server needed yet.",
+            "Work in small steps and refresh often. Change one thing, check the result, then continue. When something breaks, undo your last change first; that is usually where the problem is. Keep your files in one project folder with clear names.",
+            "Check your page on a narrow screen using the browser's device toolbar, and make sure text is readable, buttons are easy to tap, and images have alt text. A page that works well on a phone works for most of your visitors in Zambia."
+          ],
+          "durationMinutes": 18,
+          "id": "building-a-first-page",
+          "keyPoints": [
+            "index.html + styles.css + script.js is a complete first project.",
+            "Change one thing at a time and refresh to check.",
+            "Test on a phone-sized screen, not only desktop."
+          ],
+          "title": "Building Your First Page"
+        },
+        {
+          "content": [
+            "To put a static site online you upload your files to a host and point a domain name at it. Free tiers from hosts such as Firebase Hosting, Netlify, Vercel and GitHub Pages are enough for learning projects. HTTPS certificates are usually automatic and free — always use them.",
+            "Before publishing, check every link, compress large images so pages load fast on mobile data, and add a title and description so search results and shared links look right. Then share the link and ask a friend to open it on their phone.",
+            "Next steps after this course: learn Git for version control, practise forms and fetching data from APIs, then explore a framework. But depth beats speed — build several small pages first. ANICADE Academy courses build on these foundations step by step."
+          ],
+          "durationMinutes": 12,
+          "id": "publishing-and-next-steps",
+          "keyPoints": [
+            "Static hosting plus a domain puts your site online; use HTTPS.",
+            "Check links and compress images before publishing.",
+            "Git, forms and APIs are the natural next steps."
+          ],
+          "title": "Publishing Your Site and Next Steps"
+        }
+      ],
+      "level": "Beginner",
+      "passMark": 70,
+      "quiz": [
+        {
+          "answerIndex": 1,
+          "explanation": "HTML is structure, CSS is styling, and JavaScript is behaviour.",
+          "options": [
+            "CSS",
+            "HTML",
+            "JavaScript",
+            "SQL"
+          ],
+          "question": "Which language defines the structure and content of a web page?"
+        },
+        {
+          "answerIndex": 2,
+          "explanation": "Class selectors start with a dot (.card); id selectors start with a hash (#card).",
+          "options": [
+            "#card",
+            "card",
+            ".card",
+            "*card"
+          ],
+          "question": "In CSS, how do you select all elements with the class 'card'?"
+        },
+        {
+          "answerIndex": 1,
+          "explanation": "The DOM is the browser's live model of the page; JavaScript uses it to change content and handle events.",
+          "options": [
+            "Send email directly",
+            "Read and change the page's content and react to events",
+            "Replace the browser",
+            "Store files on the server"
+          ],
+          "question": "What does the DOM allow JavaScript to do?"
+        },
+        {
+          "answerIndex": 1,
+          "explanation": "Order from inside out: content, padding, border, then margin outside.",
+          "options": [
+            "Margin",
+            "Padding",
+            "The scrollbar",
+            "Nothing"
+          ],
+          "question": "In the CSS box model, what sits between the content and the border?"
+        },
+        {
+          "answerIndex": 1,
+          "explanation": "Many visitors browse on phones; media queries and narrow-screen testing keep pages usable for them.",
+          "options": [
+            "Phones are the only devices allowed online",
+            "Most visitors may use phones, and layout problems show up on narrow screens",
+            "It makes the site load faster on desktop",
+            "Search engines require it"
+          ],
+          "question": "Why test your page at a phone-sized width?"
+        }
+      ],
+      "title": "Web Development Starter"
+    }
+  ],
+  "version": 1
+}
